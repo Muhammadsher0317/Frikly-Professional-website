@@ -1,0 +1,188 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header .container{
+    text-align: center;
+    width: 1200px;
+    margin: 30px auto;
+
+}
+.container img{
+   border-bottom: 2px solid gray;
+}
+.hero .container{
+    margin: 0px auto;
+    width: 1200px;
+    height: 500px;
+    background-image: url("../imgs/backround.png");
+
+}
+.hero .container h1{
+    padding-top: 100px;
+    padding-bottom: 30px;
+    font-size: 64px;
+    font-weight: 700;
+    color: #FFFFFF;
+    width: 1200px;  
+    margin-bottom: 30px;
+}
+.hero .container h1 span{
+    color: #E67136;
+    font-size: 64px;
+    font-weight: 700;
+}
+.hero .container button{
+  background-color: #E67136;
+  width: 222px;
+  height: 59px;
+  border-radius: 50px;
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  border: none;
+  box-shadow: -10px 1px 5px rgba(0, 0, 0, 0.326);
+}
+.membership .containr {
+    margin: 0px auto;
+    width: 1200px;
+    padding: 20px;
+    margin-bottom: 30px;
+   
+    
+}
+.membership .cards{
+    width: 1200px;
+    margin: 0px auto;
+    display: flex;
+ justify-content:space-between;
+
+}
+.membership .cards .boxs{
+    width: 45% ;
+    align-items: center;
+}
+.membership .cards .boxs h1{
+    margin-top: 100px;
+    color: #E67136;
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 32px;
+    font-weight: 500;
+}
+.membership .cards .boxs h2{
+    text-align: center;
+    color: #000000;
+    font-size: 32px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+.membership .cards .boxs p{
+    text-align: center;
+    font-size: 20px;
+    font-weight: 300;
+    color: #000000;
+    margin-bottom: 30px;
+}
+.membership .cards .boxs button{
+text-align: center;
+align-items: center;
+margin: 0px auto;
+color: #FFFFFF;
+
+background-color: #E67136;
+width: 150px;
+height: 40px;
+border-radius: 50px;
+}
+.pricing .containr {
+    margin: 0px auto;
+    width: 1200px;
+    padding: 20px;
+    margin-top: 30px;
+}
+.pricing .cards{
+    width: 1200px;
+    margin: 0px auto;
+    display: flex;
+ justify-content:space-between;
+
+}
+.pricing .cards .boxs{
+    width: 45% ;
+    align-items: center;
+}
+.pricing .cards .boxs h1{
+    margin-top: 100px;
+    color: #E67136;
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 32px;
+    font-weight: 500;
+    text-align: justify;
+}
+.pricing .cards .boxs p{
+    font-weight: 300;
+    font-size: 20px;
+    color: #000000;
+    text-align: justify;
+    margin-bottom: 40px;
+}
+.pricing .cards .boxs button{
+    text-align: center;
+    background-color:  #E67136;
+    color: #FFFFFF;
+    width: 200px;
+    font-weight: 300;
+    font-size: 20px;
+    border-radius: 50px;
+    border: none;
+}
+.busines .containr {
+    margin: 0px auto;
+    width: 1200px;
+    padding: 20px;
+    margin-top: 30px;
+}
+.busines .cards{
+    width: 1200px;
+    margin: 0px auto;
+    display: flex;
+ justify-content:space-between;
+ margin-top: 50px;
+}
+.busines .cards .boxs{
+    width: 45% ;
+    align-items: center;
+}
+.busines .cards .boxs h1{
+    margin-top: 50px;
+ padding-left: 100px;
+    margin-top: 100px;
+    margin: 0px auto;
+    text-align: center;
+    color: #E67136;
+    align-items: center;
+    font-size: 48px;
+    font-weight: 700;
+    
+}
+.busines .cards .boxs p{
+   margin-top: 50px;
+    font-weight: 300;
+    font-size: 20px;
+    color: #000000;
+    text-align: justify;
+    margin-bottom: 40px;
+}
+.busines .cards .boxs button{
+    text-align: center;
+    background-color:  #E67136;
+    color: #FFFFFF;
+    width: 300px;
+    font-weight: 300;
+    font-size: 20px;
+    border-radius: 50px;
+    border: none;
+}
